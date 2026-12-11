@@ -1,0 +1,33 @@
+{
+  "publications": [
+    {
+      "year": "2026",
+      "journal": "IN SILICO RESEARCH IN BIOMEDICINE",
+      "title": "Design of an immunoinformatic-driven multi-epitope vaccine targeting HPV types 16, 33, and 45 in HIV-positive populations",
+      "authors": "Enayi, O., Grace Adaji, et al. (2026).",
+      "url": "https://doi.org/10.1016/j.insi.2026.100709"
+    },
+    {
+      "year": "2026",
+      "journal": "DISCOVERY CHEMISTRY",
+      "title": "Pharmacophore based discovery of dual inhibitors targeting TOP1 and TOP2A in resistant triple negative breast cancer",
+      "authors": "Onaji, E., Grace Adaji, Azubuike, C.C., et al. (2026).",
+      "url": "https://doi.org/10.1007/s44371-026-00603-x"
+    },
+    {
+      "year": "2026",
+      "journal": "CHEMISTRY PROCEEDINGS · MDPI",
+      "title": "Scholarly contribution — Chemistry Proceedings, Volume 18, Issue 1",
+      "authors": "Publication record supplied by author. Please replace with the exact article title and author list.",
+      "url": "https://www.mdpi.com/2673-4583/18/1/7"
+    }
+  ],
+  "projects": [
+    {"area":"ONCOLOGY","title":"Targeting TOP2A in prostate cancer","description":"Computational investigation of therapeutic candidates against TOP2A, including a mutation-informed drug-repurposing strategy.","keywords":"Drug repurposing, Molecular docking, ADMET"},
+    {"area":"PRECISION ONCOLOGY","title":"HER2-L755S and lapatinib resistance","description":"Exploring molecular mechanisms associated with resistance and opportunities for computationally guided therapeutic discovery.","keywords":"HER2, Resistance, Modeling"},
+    {"area":"METABOLIC DISEASE","title":"Adansonia digitata and type 2 diabetes","description":"Investigating the potential molecular mechanisms of baobab fruit fibre phytochemicals through experimental and computational approaches.","keywords":"Phytochemistry, Network pharmacology, Docking"},
+    {"area":"IMMUNOINFORMATICS","title":"Multi-epitope vaccine design","description":"Computational design and evaluation of vaccine candidates targeting high-risk HPV types in the context of HIV co-infection.","keywords":"Epitope prediction, Structural modeling, Immune simulation"},
+    {"area":"BREAST CANCER","title":"Dual TOP1/TOP2A inhibitors in TNBC","description":"Identifying and evaluating potential dual-target compounds as a strategy to address therapeutic resistance in triple-negative breast cancer.","keywords":"Pharmacophore, QSAR, Molecular dynamics"},
+    {"area":"AI × DRUG DISCOVERY","title":"Awele 1.0","description":"A learning-by-building project to develop practical machine-learning workflows for molecular property prediction and computational drug discovery.","keywords":"Python, Machine learning, QSAR"}
+  ]
+}

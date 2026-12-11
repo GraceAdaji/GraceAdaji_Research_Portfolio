@@ -1,0 +1,33 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "uploads"
+public_folder: "/uploads"
+collections:
+  - name: "portfolio"
+    label: "Portfolio content"
+    files:
+      - name: "site-content"
+        label: "Publications and research projects"
+        file: "data/site.json"
+        format: "json"
+        fields:
+          - label: "Publications"
+            name: "publications"
+            widget: "list"
+            summary: "{{fields.year}} — {{fields.title}}"
+            fields:
+              - { label: "Year", name: "year", widget: "string" }
+              - { label: "Journal", name: "journal", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Authors", name: "authors", widget: "string" }
+              - { label: "DOI / article link", name: "url", widget: "string" }
+          - label: "Research projects"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.area}} — {{fields.title}}"
+            fields:
+              - { label: "Research area", name: "area", widget: "string" }
+              - { label: "Project title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Keywords (comma separated)", name: "keywords", widget: "string", required: false }
