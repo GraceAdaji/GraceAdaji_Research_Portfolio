@@ -1,0 +1,63 @@
+{
+  "publications": [
+    {
+      "year": "2026",
+      "journal": "In Silico Research in Biomedicine",
+      "title": "Design of an immunoinformatic-driven multi-epitope vaccine targeting HPV types 16, 33, and 45 in HIV-positive populations",
+      "authors": "Enayi, O., Grace Adaji, et al. (2026).",
+      "url": "https://doi.org/10.1016/j.insi.2026.100709"
+    },
+    {
+      "year": "2026",
+      "journal": "Discover Chemistry",
+      "title": "Pharmacophore based discovery of dual inhibitors targeting TOP1 and TOP2A in resistant triple negative breast cancer",
+      "authors": "Onaji, E., Grace Adaji, Azubuike, C. C., et al. (2026).",
+      "url": "https://doi.org/10.1007/s44371-026-00603-x"
+    },
+    {
+      "year": "2025",
+      "journal": "Chemistry Proceedings, 18(1), 7",
+      "title": "Molecular Modelling of Withanolides Against EP2 Receptor for Treatment of Endometrial Cancer: A Pharmacokinetic and Molecular Docking Study",
+      "authors": "Grace Adaji and Asmau Nasir Hamza (2025).",
+      "url": "https://www.mdpi.com/2673-4583/18/1/7"
+    }
+  ],
+  "projects": [
+    {
+      "area": "Oncology",
+      "title": "Targeting TOP2A in prostate cancer",
+      "description": "A computational drug-repurposing investigation of FDA-approved antiprotozoal compounds against mutant TOP2A, combining gene-expression analysis, molecular docking and binding-energy estimation.",
+      "keywords": "Drug repurposing, Differential expression, Molecular docking, MM/GBSA"
+    },
+    {
+      "area": "Precision oncology",
+      "title": "HER2-L755S and lapatinib resistance",
+      "description": "A study of the HER2-L755S variant and its relationship to lapatinib resistance, using molecular modelling to examine structural and ligand-interaction changes.",
+      "keywords": "HER2, Drug resistance, Molecular modelling"
+    },
+    {
+      "area": "Metabolic disease",
+      "title": "Adansonia digitata and type 2 diabetes",
+      "description": "An investigation of baobab fruit-fibre phytochemicals that combines phytochemical characterization with network pharmacology and structure-based analyses.",
+      "keywords": "Phytochemistry, Network pharmacology, Docking"
+    },
+    {
+      "area": "Immunoinformatics",
+      "title": "A multi-epitope HPV vaccine candidate",
+      "description": "Computational design and evaluation of a multi-epitope vaccine candidate targeting HPV types 16, 33 and 45 in the context of HIV co-infection.",
+      "keywords": "Epitope prediction, Structural modelling, Immune simulation"
+    },
+    {
+      "area": "Breast cancer",
+      "title": "Dual TOP1/TOP2A inhibitors in triple-negative breast cancer",
+      "description": "Pharmacophore-guided exploration of compounds with potential activity against TOP1 and TOP2A, with the aim of addressing therapeutic resistance.",
+      "keywords": "Pharmacophore, QSAR, Molecular dynamics"
+    },
+    {
+      "area": "Machine learning",
+      "title": "Awele 1.0",
+      "description": "A learning-by-building project focused on practical machine-learning workflows for molecular property prediction and computational drug discovery.",
+      "keywords": "Python, Machine learning, QSAR"
+    }
+  ]
+}
