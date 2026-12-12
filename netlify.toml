@@ -1,4 +1,0 @@
-[build]
-  publish = "."
-
-# Netlify serves /admin/index.html directly from the published admin directory.
