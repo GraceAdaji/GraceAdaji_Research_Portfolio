@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: GraceAdaji/GraceAdaji-research-portfolio
+  repo: GraceAdaji/GraceAdaji_research_portfolio
   branch: main
   base_url: https://api.netlify.com
   auth_endpoint: auth
